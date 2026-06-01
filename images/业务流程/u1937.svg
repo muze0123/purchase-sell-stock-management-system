@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="131px" height="51px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask fill="white" id="clip8412">
+      <path d="M 120 0  L 0 0  L 0 40  L 120 40  L 120 0  Z " fill-rule="evenodd" />
+    </mask>
+    <filter x="4090px" y="6563px" width="131px" height="51px" filterUnits="userSpaceOnUse" id="filter8413">
+      <feOffset dx="3" dy="3" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.34901960784313724 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget8414">
+      <path d="M 120 0  L 0 0  L 0 40  L 120 40  L 120 0  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" transform="matrix(1 0 0 1 4092 6565 )" />
+      <path d="M 120 0  L 0 0  L 0 40  L 120 40  L 120 0  Z " stroke-width="2" stroke="#333333" fill="none" transform="matrix(1 0 0 1 4092 6565 )" mask="url(#clip8412)" />
+      <path d="M 12.5 0  L 12.5 40  M 107.5 0  L 107.5 40  " stroke-width="1" stroke="#333333" fill="none" transform="matrix(1 0 0 1 4092 6565 )" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -4090 -6563 )">
+    <use xlink:href="#widget8414" filter="url(#filter8413)" />
+    <use xlink:href="#widget8414" />
+  </g>
+</svg>

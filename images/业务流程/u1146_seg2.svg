@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="34px" height="34px" preserveAspectRatio="xMinYMid meet" viewBox="533 366  34 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask fill="white" id="clip8128">
+      <path d="M 500.5 320  L 599.5 320  L 599.5 348  L 500.5 348  Z M 500.5 274  L 599.5 274  L 599.5 401  L 500.5 401  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <path d="M 550 320  L 550 286  M 550 348  L 550 382  " stroke-width="2" stroke="#aaaaaa" fill="none" />
+  <path d="M 550 284  A 3.5 3.5 0 0 0 546.5 287.5 A 3.5 3.5 0 0 0 550 291 A 3.5 3.5 0 0 0 553.5 287.5 A 3.5 3.5 0 0 0 550 284 Z M 542 374.6  L 550 384  L 558 374.6  L 550 378.2  L 542 374.6  Z " fill-rule="nonzero" fill="#aaaaaa" stroke="none" mask="url(#clip8128)" />
+</svg>

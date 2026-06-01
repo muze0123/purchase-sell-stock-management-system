@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="70px" height="190px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="5882" y1="5190.79207920792" x2="5942" y2="5188.374999999999" id="LinearGradient8114">
+      <stop id="Stop8115" stop-color="#60bc7a" offset="0" />
+      <stop id="Stop8116" stop-color="#5ac2d7" offset="1" />
+    </linearGradient>
+    <filter x="5877px" y="5090px" width="70px" height="190px" filterUnits="userSpaceOnUse" id="filter8117">
+      <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.34901960784313724 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget8118">
+      <path d="M 5883 5100  A 4 4 0 0 1 5887 5096 L 5937 5096  A 4 4 0 0 1 5941 5100 L 5941 5270  A 4 4 0 0 1 5937 5274 L 5887 5274  A 4 4 0 0 1 5883 5270 L 5883 5100  Z " fill-rule="nonzero" fill="url(#LinearGradient8114)" stroke="none" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -5877 -5090 )">
+    <use xlink:href="#widget8118" filter="url(#filter8117)" />
+    <use xlink:href="#widget8118" />
+  </g>
+</svg>

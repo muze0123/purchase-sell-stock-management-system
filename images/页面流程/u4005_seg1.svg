@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="10px" height="116px" preserveAspectRatio="xMidYMin meet" viewBox="356 989  8 116" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 295 994  L 355 994  A 5 5 0 0 1 360 999 L 360 1095  A 5 5 0 0 0 365 1100 L 431 1100  " stroke-width="2" stroke="#0066ff" fill="none" />
+  <path d="M 296.5 990.5  A 3.5 3.5 0 0 0 293 994 A 3.5 3.5 0 0 0 296.5 997.5 A 3.5 3.5 0 0 0 300 994 A 3.5 3.5 0 0 0 296.5 990.5 Z M 423.6 1108  L 433 1100  L 423.6 1092  L 427.2 1100  L 423.6 1108  Z " fill-rule="nonzero" fill="#0066ff" stroke="none" />
+</svg>

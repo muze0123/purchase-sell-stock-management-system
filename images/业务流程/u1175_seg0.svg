@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="10px" height="105px" preserveAspectRatio="xMidYMin meet" viewBox="2029 285  8 105" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask fill="white" id="clip8135">
+      <path d="M 1996.5 321  L 2069.5 321  L 2069.5 349  L 1996.5 349  Z M 1996.5 275  L 2069.5 275  L 2069.5 402  L 1996.5 402  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <path d="M 2033 321  L 2033 287  M 2033 349  L 2033 383  " stroke-width="2" stroke="#aaaaaa" fill="none" />
+  <path d="M 2033 285  A 3.5 3.5 0 0 0 2029.5 288.5 A 3.5 3.5 0 0 0 2033 292 A 3.5 3.5 0 0 0 2036.5 288.5 A 3.5 3.5 0 0 0 2033 285 Z M 2025 375.6  L 2033 385  L 2041 375.6  L 2033 379.2  L 2025 375.6  Z " fill-rule="nonzero" fill="#aaaaaa" stroke="none" mask="url(#clip8135)" />
+</svg>
